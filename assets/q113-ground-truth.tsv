@@ -1,0 +1,44 @@
+filename	Sample_ID	Species_Name	Annotation Completion	Notes
+BAXplate23_A1.mzML	P2_A1_BAX1814	White crowned Robin-chat A	Yes
+BAXplate23_A10.mzML	P2_A10_BAX1823	White's tree frog	Yes
+BAXplate23_A11.mzML	P2_A11_BAX1824	Rainbow tree snake	Yes
+BAXplate23_A12.mzML	P2_A12_Blank_1	(Blank)	Yes
+BAXplate23_A2.mzML	P2_A2_BAX1815	Yellow-headed Blackbird intestine	Yes
+BAXplate23_A3.mzML	P2_A3_BAX1816	Llama	Yes
+BAXplate23_A4.mzML	P2_A4_BAX1817	Chinese Bamboo partridge	Yes
+BAXplate23_A5.mzML	P2_A5_BAX1818	Yunnan Large Niltava	Yes
+BAXplate23_A6.mzML	P2_A6_BAX1819	Northern plains grey langur	Yes
+BAXplate23_A7.mzML	P2_A7_BAX1820	Eastern Emu L	Yes
+BAXplate23_A8.mzML	P2_A8_BAX1821	Bolivian cock of the rock E	Yes
+BAXplate23_A9.mzML	P2_A9_BAX1822	Beaked coralfish intestine	Yes
+BAXplate23_B1.mzML	P2_B1_BAX1825	Oriole Warbler	Yes
+BAXplate23_B10.mzML	P2_B10_BAX1834	Purple collared woodstar	Yes
+BAXplate23_B11.mzML	P2_B11_BAX1835	Sudan Golden Sparrow	Yes
+BAXplate23_B12.mzML	P2_B12_Blank_2	(Blank)	No
+BAXplate23_B2.mzML	P2_B2_BAX1826	Angolan red neck spurfowl	Yes
+BAXplate23_B3.mzML	P2_B3_BAX1827	White collared Yuhina	Yes
+BAXplate23_B4.mzML	P2_B4_BAX1828	Asian water monitor	Yes
+BAXplate23_B5.mzML	P2_B5_BAX1829	Grass snake	Yes
+BAXplate23_B6.mzML	P2_B6_BAX1830	Indian nilgai M	Yes
+BAXplate23_B7.mzML	P2_B7_BAX1831	Burrowing owl	Yes
+BAXplate23_B8.mzML	P2_B8_BAX1832	Caracal	Yes
+BAXplate23_B9.mzML	P2_B9_BAX1833	Carolina pygmy rattlesnake	No
+BAXplate23_C1.mzML	P2_C1_BAX1836	Reynold's ground cuckoo	No	255 CDC 50, 255 CA 25, 25R COC10; margin note: 24R 255 GA 3,12,10 / 3,7,12,1 (digits uncertain)
+BAXplate23_C10.mzML	P2_C10_BAX1845	King penguin E	No	CDC 60, 16a 38, CA 1.0
+BAXplate23_C11.mzML	P2_C11_BAX1846	Reticulated giraffe	No
+BAXplate23_C12.mzML	P2_C12_Blank_3	(Blank)	No
+BAXplate23_C2.mzML	P2_C2_BAX1837	Egyptian plover	No	16a 50, CDC 40, CA 8, 15a 1.0
+BAXplate23_C3.mzML	P2_C3_BAX1838	Red eared slider L	No	255 3,7,12,22,81, 255 3,7,22,19
+BAXplate23_C4.mzML	P2_C4_BAX1839	Asian fairy bluebird K	No	CDC 78, 16a 21, CA 0.4
+BAXplate23_C5.mzML	P2_C5_BAX1840	White faced whistling duck L	Yes	CDC 98, 15a 1.0
+BAXplate23_C6.mzML	P2_C6_BAX1841	Galah	No
+BAXplate23_C7.mzML	P2_C7_BAX1842	Southern Madagascar red frog	No
+BAXplate23_C8.mzML	P2_C8_BAX1843	Hognosed viper (Lansberg's Hognosed Pit Viper)	No	88 CA, 12 CDC
+BAXplate23_C9.mzML	P2_C9_BAX1844	Helmeted water toad	No
+BAXplate23_D1.mzML	P2_D1_BAX1847	Swan Goose	No	CDC 91, 15a 4, 23R 5
+BAXplate23_D10.mzML	P2_D10_BAX1856	Goldfish	Yes
+BAXplate23_D11.mzML	P2_D11_BAX1857	Trinidad snail eater	Yes
+BAXplate23_D12.mzML	P2_D12_Blank_4	(Blank)	No
+BAXplate23_D2.mzML	P2_D2_BAX1848	Eastern Emu K	Yes	27 CDC 54, 4 major unk C27 BAs
+BAXplate23_D3.mzML	P2_D3_BAX1849	Victorian forest tree frog	No
+BAXplate23_D4.mzML	P2_D4_BAX1850	European hake	No
