@@ -41,6 +41,29 @@ image cold.
    Read whichever applies in full before your first transcription of that page type — the style
    rules in each apply to every page of that type, not just the one shown.
 
+## Bundled source documents
+
+These source PDFs and their prior transcription output are bundled directly in this skill's
+`assets/` folder (not just referenced by local path), so they're available to anyone who has this
+skill installed — including users who don't have access to the original notebook owner's machine:
+
+- `assets/bax-plate-extractions/` — source PDF
+  `Bile Acid Summary - BAX Plate Extractions.pdf`, plus an `output/` subfolder with prior
+  transcription CSVs (`BAXplate23_manual_review.csv`, `BAXplate23_summary.csv`,
+  `page2_cat_feces_note.csv`, `page3_species_list.csv`).
+- `assets/precursor-tables/` — source PDF
+  `Bile Acid Summary - Precursor Tables.pdf`, plus a `Transcription/` subfolder with prior
+  transcription CSVs (`page1_isotope_reference_tables.csv`,
+  `page2_elemental_exact_masses_and_gnps_notes.csv`, `precursor_mz_master_table_pages3-10.csv`,
+  `lysoPC_lysoPE_stereochemistry_pages11-12.csv`).
+
+Check these when the user references a page/folder by name without attaching a file, or when
+picking up follow-on work from a previous session. On the original notebook owner's own machine,
+the live/editable copies of these same folders also live under
+`~/Dorrestein Lab/BA Agentic Project/Bile Acid Summary Notes/` — prefer that local path over the
+bundled copy when both are available, since it may be more current; fall back to the bundled copy
+otherwise.
+
 ## Identify the page type
 
 Glossary.md's "Page types" section describes the two known formats:
